@@ -66,10 +66,10 @@ export default function HomePage() {
             <Image
               src="/images/colazione.svg"
               alt=""
-              width={48}
-              height={48}
+              width={56}
+              height={56}
               aria-hidden="true"
-              className="w-12 h-12 object-contain opacity-85 mb-3"
+              className="w-14 h-14 object-contain opacity-85 mb-3"
             />
             <span className="text-[11px] uppercase tracking-[0.28em] text-[#5D4037] font-medium mb-2">
               Benvenuti al Montenotte
@@ -124,7 +124,7 @@ export default function HomePage() {
       <section className="bg-gradient-to-r from-pink-50 via-[#faf7ed] to-[#9F9A8F]/15 py-16 px-4 sm:px-6 border-t border-pink-100/70">
         <div className="max-w-2xl mx-auto flex flex-col items-center text-center">
           <Image
-            src="/images/coffe_machine.svg"
+            src="/images/coffe_shop.svg"
             alt=""
             width={48}
             height={48}
