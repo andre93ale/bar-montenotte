@@ -3,13 +3,13 @@ import { DATI_BAR } from "@/data/montenotte";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#F4F3F6] border-t border-slate-200/80 text-slate-600 mt-20">
+    <footer className="bg-[#F4F3F6] border-t border-stone-200/80 text-stone-700 mt-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-14 grid grid-cols-1 md:grid-cols-3 gap-10 text-sm">
         <div className="space-y-3">
-          <p className="font-serif text-2xl text-slate-900">
+          <p className="font-serif font-bold text-2xl text-[#3E2723]">
             Montenotte — Dal 1929
           </p>
-          <p className="text-xs leading-relaxed text-stone-700">
+          <p className="text-sm leading-relaxed text-stone-700">
             Nel cuore di Piazza della Vittoria a Cairo Montenotte: colazioni
             sfogliate, gelateria artigianale, torte su ordinazione e aperitivi
             bistrot.
@@ -18,7 +18,7 @@ export default function Footer() {
             href={DATI_BAR.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-[#3E2723] hover:underline pt-1"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#3E2723] hover:underline pt-1"
           >
             <span>Seguici su Instagram (@montenottebargelateria)</span>
             <svg
@@ -37,48 +37,60 @@ export default function Footer() {
           </a>
         </div>
 
-        <div className="space-y-2">
-          <p className="text-xs uppercase tracking-widest font-medium text-slate-900">
+        <div className="space-y-2.5">
+          <p className="text-sm uppercase tracking-widest font-semibold text-[#3E2723]">
             Esplora
           </p>
-          <ul className="space-y-1.5 text-xs">
+          <ul className="space-y-2 text-sm">
             <li>
-              <Link href="/menu" className="hover:text-[#4E342E]">
+              <Link
+                href="/menu"
+                className="hover:text-[#3E2723] transition-colors"
+              >
                 La Carta del Bar
               </Link>
             </li>
             <li>
-              <Link href="/shop" className="hover:text-[#4E342E]">
+              <Link
+                href="/shop"
+                className="hover:text-[#3E2723] transition-colors"
+              >
                 Shop & Ritiro in Piazza
               </Link>
             </li>
             <li>
-              <Link href="/prenota" className="hover:text-[#4E342E]">
+              <Link
+                href="/prenota"
+                className="hover:text-[#3E2723] transition-colors"
+              >
                 Prenota Tavolo o Torta
               </Link>
             </li>
             <li>
-              <Link href="/chi-siamo" className="hover:text-[#4E342E]">
+              <Link
+                href="/chi-siamo"
+                className="hover:text-[#3E2723] transition-colors"
+              >
                 La Storia dal 1929
               </Link>
             </li>
           </ul>
         </div>
 
-        <div className="space-y-2 text-xs">
-          <p className="text-xs uppercase tracking-widest font-medium text-slate-900">
+        <div className="space-y-2.5 text-sm">
+          <p className="text-sm uppercase tracking-widest font-semibold text-[#3E2723]">
             Dove Siamo & Orari
           </p>
-          <p>{DATI_BAR.indirizzo}</p>
+          <p className="leading-relaxed">{DATI_BAR.indirizzo}</p>
           <p>{DATI_BAR.orari}</p>
-          <p className="text-[#4E342E] font-medium pt-1">
+          <p className="text-[#3E2723] font-semibold pt-1">
             WhatsApp: {DATI_BAR.telefonoDisplay}
           </p>
-          <p className="text-[11px] text-stone-700">{DATI_BAR.notaWhatsapp}</p>
+          <p className="text-xs text-[#5D4037]">{DATI_BAR.notaWhatsapp}</p>
         </div>
       </div>
 
-      <div className="border-t border-slate-200/80 py-5 text-center text-[11px] text-stone-700">
+      <div className="border-t border-stone-200/80 py-5 text-center text-xs text-stone-700">
         © 2026 Montenotte Bar Pasticceria Gelateria — Cairo Montenotte (SV)
       </div>
     </footer>
