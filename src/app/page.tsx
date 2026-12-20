@@ -72,7 +72,7 @@ export default function HomePage() {
               className="w-12 h-12 object-contain opacity-85 mb-3"
             />
             <span className="text-[11px] uppercase tracking-[0.28em] text-[#5D4037] font-medium mb-2">
-              Benvenuti da Montenotte
+              Benvenuti al Montenotte
             </span>
             <h2 className="font-serif font-bold text-[34px] sm:text-[44px] leading-[1.15] tracking-tight text-[#3E2723]">
               Una storia di famiglia e passione dal 1929
