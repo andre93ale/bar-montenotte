@@ -14,6 +14,8 @@ export default function HomePage() {
           src="/images/locale.jpg"
           alt="Montenotte Bar Pasticceria Gelateria Piazza della Vittoria"
           fill
+          fetchPriority="high"
+          quality={70}
           preload
           sizes="100vw"
           className="object-cover object-center"
