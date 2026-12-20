@@ -1,0 +1,153 @@
+"use client";
+
+import Link from "next/link";
+import Image from "next/image";
+import { DATI_BAR, PRODOTTI } from "@/data/montenotte";
+import ProdottoCard from "@/components/ProdottoCard";
+
+export default function HomePage() {
+  return (
+    <div className="bg-[#faf7ed] text-stone-700">
+      {/* HERO A TUTTO SCHERMO CON HEADER TRASPARENTE SOPRA */}
+      <section className="relative min-h-[82vh] flex items-center justify-center text-center px-4 sm:px-6 overflow-hidden">
+        <Image
+          src="/images/locale.jpg"
+          alt="Montenotte Bar Pasticceria Gelateria Piazza della Vittoria"
+          fill
+          preload
+          sizes="100vw"
+          className="object-cover object-center"
+        />
+        {/* Velo caldo luminoso che sfuma verso #faf7ed */}
+        <div className="absolute inset-0 bg-gradient-to-b from-stone-950/45 via-stone-950/25 to-[#faf7ed]" />
+
+        <div className="relative z-10 max-w-3xl mx-auto pt-24 pb-12 space-y-6">
+          <span className="inline-block bg-white/85 backdrop-blur-xs text-[#3E2723] text-[11px] uppercase tracking-[0.25em] font-medium px-4 py-1.5 rounded-full">
+            Piazza della Vittoria • Dal 1929
+          </span>
+
+          <h1
+            style={{ textShadow: "0 2px 20px rgba(24, 15, 10, 0.55)" }}
+            className="font-serif font-semibold text-3xl sm:text-5xl md:text-6xl text-white leading-[1.12]"
+          >
+            L&apos;arte della dolcezza a Cairo Montenotte
+          </h1>
+
+          <p
+            style={{ textShadow: "0 1px 12px rgba(24, 15, 10, 0.6)" }}
+            className="text-base sm:text-lg text-white font-normal max-w-xl mx-auto leading-relaxed"
+          >
+            Colazioni artigianali, granite siciliane, gelato mantecato fresco e
+            aperitivi bistrot nel cuore della piazza.
+          </p>
+
+          <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Link
+              href="/shop"
+              className="w-full sm:w-auto bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 rounded-full transition-all shadow-md"
+            >
+              Ordina Online
+            </Link>
+            <Link
+              href="/prenota"
+              className="w-full sm:w-auto bg-white/95 hover:bg-white text-stone-800 text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 rounded-full transition-all shadow-md"
+            >
+              Prenota Tavolo o Torta
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* SEZIONE UNICA: STORIA + SPECIALITÀ */}
+      <section className="bg-[#faf7ed] py-20 px-4 sm:px-6">
+        <div className="max-w-6xl mx-auto space-y-20">
+          {/* Blocco 1: Storia */}
+          <div className="max-w-3xl mx-auto text-center flex flex-col items-center">
+            <Image
+              src="/images/colazione.svg"
+              alt=""
+              width={48}
+              height={48}
+              aria-hidden="true"
+              className="w-12 h-12 object-contain opacity-85 mb-3"
+            />
+            <span className="text-[11px] uppercase tracking-[0.28em] text-[rgb(159,154,143)] font-medium mb-2">
+              Benvenuti da Montenotte
+            </span>
+            <h2 className="font-serif font-bold text-[34px] sm:text-[44px] leading-[1.15] tracking-tight text-[#3E2723]">
+              Una storia di famiglia e passione dal 1929
+            </h2>
+            <div className="w-12 h-px bg-[rgb(159,154,143)] mx-auto my-5" />
+            <p className="text-sm sm:text-base text-stone-600 font-light leading-relaxed mb-6">
+              Affacciato su Piazza della Vittoria, il nostro locale unisce la
+              tradizione della pasticceria e gelateria artigianale al piacere di
+              un bistrot contemporaneo. Ogni creazione nasce da ingredienti
+              genuini, lievitazioni lente e attenzione per ogni ospite.
+            </p>
+            <Link
+              href="/menu"
+              className="text-xs uppercase tracking-[0.2em] text-[#3E2723] font-medium border-b border-[rgb(159,154,143)] pb-1 hover:border-[#3E2723] transition-colors"
+            >
+              Sfoglia la Carta del Bar →
+            </Link>
+          </div>
+
+          {/* Blocco 2: Vetrina Prodotti */}
+          <div className="space-y-12">
+            <div className="text-center flex flex-col items-center">
+              <Image
+                src="/images/cake.svg"
+                alt=""
+                width={48}
+                height={48}
+                aria-hidden="true"
+                className="w-12 h-12 object-contain opacity-85 mb-3"
+              />
+              <span className="text-[11px] uppercase tracking-[0.25em] text-[rgb(159,154,143)] font-medium mb-2">
+                Bottega Online
+              </span>
+              <h2 className="font-serif font-bold text-[34px] sm:text-[44px] leading-[1.15] tracking-tight text-[#3E2723]">
+                Le Nostre Specialità da Ritirare
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {PRODOTTI.map((prodotto) => (
+                <ProdottoCard key={prodotto.id} prodotto={prodotto} />
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FASCIA PRENOTAZIONE CON SFUMATURA ROSA -> CREMA -> GRIGIO PIETRA */}
+      <section className="bg-gradient-to-r from-pink-50 via-[#faf7ed] to-[#9F9A8F]/15 py-16 px-4 sm:px-6 border-t border-pink-100/70">
+        <div className="max-w-2xl mx-auto flex flex-col items-center text-center">
+          <Image
+            src="/images/coffe_machine.svg"
+            alt=""
+            width={48}
+            height={48}
+            aria-hidden="true"
+            className="w-12 h-12 object-contain opacity-85 mb-3"
+          />
+          <span className="text-[11px] uppercase tracking-[0.25em] text-[rgb(159,154,143)] font-medium mb-2">
+            In Piazza della Vittoria
+          </span>
+          <h2 className="font-serif font-bold text-[34px] sm:text-[44px] leading-[1.15] tracking-tight text-[#3E2723] mb-4">
+            Prenota il tuo tavolo o una torta artigianale
+          </h2>
+          <p className="text-xs sm:text-sm text-stone-600 font-normal max-w-xl mx-auto mb-6">
+            {DATI_BAR.indirizzo} • {DATI_BAR.orari}
+          </p>
+          <Link
+            href="/prenota"
+            className="inline-block bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] text-xs uppercase tracking-[0.2em] font-medium px-8 py-3.5 rounded-full transition-colors"
+          >
+            Vai alle Prenotazioni
+          </Link>
+        </div>
+      </section>
+    </div>
+  );
+}
