@@ -14,10 +14,12 @@ export default function PrenotaPage() {
   const [statoEta, setStatoEta] = useState<
     "non-verificato" | "maggiorenne" | "minorenne"
   >("non-verificato");
+  const isAperitivo = tipo === "Tavolo Aperitivo in Piazza";
+  const invioConsentito = !isAperitivo || statoEta === "maggiorenne";
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (statoEta !== "maggiorenne") {
+    if (!invioConsentito) {
       return;
     }
     const testo = `Ciao Montenotte! Vorrei prenotare:\n• Servizio: ${tipo}\n• Dettagli/Persone: ${persone}\n• Quando: ${dataOra}\n• Nome: ${nome}${
@@ -139,13 +141,15 @@ export default function PrenotaPage() {
             className="w-full rounded-xl border border-stone-200 bg-[#f9f7ee] px-3.5 py-2.5 text-xs focus:outline-none focus:border-[#5D4037]"
           />
         </div>
-        <VerificaEta statoEta={statoEta} onChange={setStatoEta} />
+        {isAperitivo && (
+          <VerificaEta statoEta={statoEta} onChange={setStatoEta} />
+        )}
 
         <button
           type="submit"
-          disabled={statoEta !== "maggiorenne"}
+          disabled={!invioConsentito}
           className={`w-full text-xs uppercase tracking-widest font-medium py-3.5 rounded-full transition-colors ${
-            statoEta === "maggiorenne"
+            invioConsentito
               ? "bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] cursor-pointer shadow-sm"
               : "bg-stone-200 text-stone-500 cursor-not-allowed"
           }`}

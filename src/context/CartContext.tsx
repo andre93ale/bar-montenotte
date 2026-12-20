@@ -35,6 +35,13 @@ export function CartProvider({ children }: { children: ReactNode }) {
     "non-verificato" | "maggiorenne" | "minorenne"
   >("non-verificato");
 
+  const contieneAlcolici = carrello.some(
+    (item) =>
+      item.prodotto.categoria === "aperitivo" ||
+      item.prodotto.id === "aperitivo-gin-bistrot",
+  );
+  const invioConsentito = !contieneAlcolici || statoEta === "maggiorenne";
+
   const aggiungiAlCarrello = (prodotto: Prodotto, scelte?: string[]) => {
     const sceltePulite = scelte && scelte.length > 0 ? scelte : undefined;
     const chiave = sceltePulite
@@ -74,7 +81,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
 
   const inviaOrdineWhatsApp = (e: React.FormEvent) => {
     e.preventDefault();
-    if (carrello.length === 0 || statoEta !== "maggiorenne") return;
+    if (carrello.length === 0 || !invioConsentito) return;
 
     const elenco = carrello
       .map(
@@ -250,19 +257,22 @@ export function CartProvider({ children }: { children: ReactNode }) {
                   onChange={(e) => setNoteOrdine(e.target.value)}
                   className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2 text-xs focus:outline-none focus:border-[#5D4037]"
                 />
-                <VerificaEta statoEta={statoEta} onChange={setStatoEta} />
+                {contieneAlcolici && (
+                  <VerificaEta statoEta={statoEta} onChange={setStatoEta} />
+                )}
 
                 <button
                   type="submit"
-                  disabled={statoEta !== "maggiorenne"}
+                  disabled={!invioConsentito}
                   className={`w-full font-medium py-3 rounded-full text-xs tracking-wide transition-colors ${
-                    statoEta === "maggiorenne"
+                    invioConsentito
                       ? "bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] cursor-pointer shadow-sm"
                       : "bg-stone-200 text-stone-500 cursor-not-allowed"
                   }`}
                 >
                   Invia Ordine su WhatsApp
                 </button>
+
                 <p className="text-[11px] text-center text-stone-500">
                   Pagamento al ritiro in Piazza della Vittoria •{" "}
                   {DATI_BAR.notaWhatsapp}
