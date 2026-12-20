@@ -27,7 +27,7 @@ export const DATI_BAR = {
   notaWhatsapp: "Ordini WhatsApp (solo messaggi scritti, no vocali)",
   orari: "Mar - Dom: 07:00 - 20:00 | Chiuso il Lunedì",
   aperitivoOrari: "Tutti i giorni 12:00 – 14:00 e 18:00 – 20:30",
-  instagram: "https://instagram.com",
+  instagram: "https://www.instagram.com/montenottebargelateria/",
 };
 
 export const GUSTI_GELATO = [
