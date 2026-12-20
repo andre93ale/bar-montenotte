@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { DATI_BAR } from "@/data/montenotte";
 import Image from "next/image";
+import VerificaEta from "@/components/VerificaEta";
 
 export default function PrenotaPage() {
   const [tipo, setTipo] = useState("Tavolo Aperitivo in Piazza");
@@ -10,9 +11,15 @@ export default function PrenotaPage() {
   const [dataOra, setDataOra] = useState("");
   const [nome, setNome] = useState("");
   const [note, setNote] = useState("");
+  const [statoEta, setStatoEta] = useState<
+    "non-verificato" | "maggiorenne" | "minorenne"
+  >("non-verificato");
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    if (statoEta !== "maggiorenne") {
+      return;
+    }
     const testo = `Ciao Montenotte! Vorrei prenotare:\n• Servizio: ${tipo}\n• Dettagli/Persone: ${persone}\n• Quando: ${dataOra}\n• Nome: ${nome}${
       note ? `\n• Richieste particolari: ${note}` : ""
     }`;
@@ -132,10 +139,16 @@ export default function PrenotaPage() {
             className="w-full rounded-xl border border-stone-200 bg-[#f9f7ee] px-3.5 py-2.5 text-xs focus:outline-none focus:border-[#5D4037]"
           />
         </div>
+        <VerificaEta statoEta={statoEta} onChange={setStatoEta} />
 
         <button
           type="submit"
-          className="w-full bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] text-xs uppercase tracking-widest font-medium py-3.5 rounded-full transition-colors cursor-pointer shadow-sm"
+          disabled={statoEta !== "maggiorenne"}
+          className={`w-full text-xs uppercase tracking-widest font-medium py-3.5 rounded-full transition-colors ${
+            statoEta === "maggiorenne"
+              ? "bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] cursor-pointer shadow-sm"
+              : "bg-stone-200 text-stone-500 cursor-not-allowed"
+          }`}
         >
           Invia Richiesta su WhatsApp
         </button>

@@ -3,6 +3,7 @@
 import { createContext, useContext, useState, ReactNode } from "react";
 import { Prodotto, DATI_BAR } from "@/data/montenotte";
 import Link from "next/link";
+import VerificaEta from "@/components/VerificaEta";
 
 export interface CartItem {
   chiave: string;
@@ -30,6 +31,9 @@ export function CartProvider({ children }: { children: ReactNode }) {
   const [nomeCliente, setNomeCliente] = useState("");
   const [orarioRitiro, setOrarioRitiro] = useState("");
   const [noteOrdine, setNoteOrdine] = useState("");
+  const [statoEta, setStatoEta] = useState<
+    "non-verificato" | "maggiorenne" | "minorenne"
+  >("non-verificato");
 
   const aggiungiAlCarrello = (prodotto: Prodotto, scelte?: string[]) => {
     const sceltePulite = scelte && scelte.length > 0 ? scelte : undefined;
@@ -70,7 +74,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
 
   const inviaOrdineWhatsApp = (e: React.FormEvent) => {
     e.preventDefault();
-    if (carrello.length === 0) return;
+    if (carrello.length === 0 || statoEta !== "maggiorenne") return;
 
     const elenco = carrello
       .map(
@@ -246,10 +250,16 @@ export function CartProvider({ children }: { children: ReactNode }) {
                   onChange={(e) => setNoteOrdine(e.target.value)}
                   className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2 text-xs focus:outline-none focus:border-[#5D4037]"
                 />
+                <VerificaEta statoEta={statoEta} onChange={setStatoEta} />
 
                 <button
                   type="submit"
-                  className="w-full bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] font-medium py-3 rounded-full text-xs tracking-wide transition-colors cursor-pointer shadow-sm"
+                  disabled={statoEta !== "maggiorenne"}
+                  className={`w-full font-medium py-3 rounded-full text-xs tracking-wide transition-colors ${
+                    statoEta === "maggiorenne"
+                      ? "bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] cursor-pointer shadow-sm"
+                      : "bg-stone-200 text-stone-500 cursor-not-allowed"
+                  }`}
                 >
                   Invia Ordine su WhatsApp
                 </button>
