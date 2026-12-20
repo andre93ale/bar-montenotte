@@ -124,7 +124,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
             <div className="space-y-5">
               <div className="flex items-center justify-between border-b border-stone-200/80 pb-4">
                 <div>
-                  <span className="text-[11px] uppercase tracking-widest text-[rgb(159,154,143)] font-medium">
+                  <span className="text-[11px] uppercase tracking-widest text-[#5D4037] font-medium">
                     Bottega Online
                   </span>
                   <h2 className="font-serif text-2xl text-[#3E2723]">

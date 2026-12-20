@@ -9,7 +9,7 @@ export default function Footer() {
           <p className="font-serif text-2xl text-slate-900">
             Montenotte — Dal 1929
           </p>
-          <p className="text-xs leading-relaxed text-slate-500">
+          <p className="text-xs leading-relaxed text-stone-700">
             Nel cuore di Piazza della Vittoria a Cairo Montenotte: colazioni
             sfogliate, gelateria artigianale, torte su ordinazione e aperitivi
             bistrot.
@@ -74,11 +74,11 @@ export default function Footer() {
           <p className="text-[#4E342E] font-medium pt-1">
             WhatsApp: {DATI_BAR.telefonoDisplay}
           </p>
-          <p className="text-[11px] text-slate-400">{DATI_BAR.notaWhatsapp}</p>
+          <p className="text-[11px] text-stone-700">{DATI_BAR.notaWhatsapp}</p>
         </div>
       </div>
 
-      <div className="border-t border-slate-200/80 py-5 text-center text-[11px] text-slate-400">
+      <div className="border-t border-slate-200/80 py-5 text-center text-[11px] text-stone-700">
         © 2026 Montenotte Bar Pasticceria Gelateria — Cairo Montenotte (SV)
       </div>
     </footer>

@@ -20,7 +20,7 @@ export default function MenuPage() {
           aria-hidden="true"
           className="w-12 h-12 object-contain opacity-85"
         />
-        <span className="text-[11px] uppercase tracking-[0.25em] text-[rgb(159,154,143)] font-medium">
+        <span className="text-[11px] uppercase tracking-[0.25em] text-[#5D4037] font-medium">
           Dalla Mattina all&apos;Aperitivo
         </span>
         <h1 className="font-serif font-bold text-[34px] sm:text-[44px] leading-[1.15] tracking-tight text-[#3E2723]">

@@ -63,7 +63,7 @@ export default function ProdottoCard({ prodotto }: { prodotto: Prodotto }) {
             </span>
           </div>
 
-          <p className="text-[11px] uppercase tracking-wider text-[rgb(159,154,143)] font-medium">
+          <p className="text-[11px] uppercase tracking-wider text-[#5D4037] font-medium">
             {prodotto.unita}
           </p>
 

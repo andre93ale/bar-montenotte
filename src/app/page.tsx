@@ -71,7 +71,7 @@ export default function HomePage() {
               aria-hidden="true"
               className="w-12 h-12 object-contain opacity-85 mb-3"
             />
-            <span className="text-[11px] uppercase tracking-[0.28em] text-[rgb(159,154,143)] font-medium mb-2">
+            <span className="text-[11px] uppercase tracking-[0.28em] text-[#5D4037] font-medium mb-2">
               Benvenuti da Montenotte
             </span>
             <h2 className="font-serif font-bold text-[34px] sm:text-[44px] leading-[1.15] tracking-tight text-[#3E2723]">
@@ -103,7 +103,7 @@ export default function HomePage() {
                 aria-hidden="true"
                 className="w-12 h-12 object-contain opacity-85 mb-3"
               />
-              <span className="text-[11px] uppercase tracking-[0.25em] text-[rgb(159,154,143)] font-medium mb-2">
+              <span className="text-[11px] uppercase tracking-[0.25em] text-[#5D4037] font-medium mb-2">
                 Bottega Online
               </span>
               <h2 className="font-serif font-bold text-[34px] sm:text-[44px] leading-[1.15] tracking-tight text-[#3E2723]">
@@ -131,7 +131,7 @@ export default function HomePage() {
             aria-hidden="true"
             className="w-12 h-12 object-contain opacity-85 mb-3"
           />
-          <span className="text-[11px] uppercase tracking-[0.25em] text-[rgb(159,154,143)] font-medium mb-2">
+          <span className="text-[11px] uppercase tracking-[0.25em] text-[#5D4037] font-medium mb-2">
             In Piazza della Vittoria
           </span>
           <h2 className="font-serif font-bold text-[34px] sm:text-[44px] leading-[1.15] tracking-tight text-[#3E2723] mb-4">
