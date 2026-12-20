@@ -9,7 +9,7 @@ export default function HomePage() {
   return (
     <div className="bg-[#faf7ed] text-stone-700">
       {/* HERO A TUTTO SCHERMO CON HEADER TRASPARENTE SOPRA */}
-      <section className="relative min-h-[82vh] flex items-center justify-center text-center px-4 sm:px-6 overflow-hidden">
+      <section className="relative min-h-[60vh] flex items-center justify-center text-center px-4 sm:px-6 overflow-hidden">
         <Image
           src="/images/locale.jpg"
           alt="Montenotte Bar Pasticceria Gelateria Piazza della Vittoria"
@@ -21,36 +21,36 @@ export default function HomePage() {
         {/* Velo caldo luminoso che sfuma verso #faf7ed */}
         <div className="absolute inset-0 bg-gradient-to-b from-stone-950/45 via-stone-950/25 to-[#faf7ed]" />
 
-        <div className="relative z-10 max-w-3xl mx-auto pt-24 pb-12 space-y-6">
-          <span className="inline-block bg-white/85 backdrop-blur-xs text-[#3E2723] text-[11px] uppercase tracking-[0.25em] font-medium px-4 py-1.5 rounded-full">
+        <div className="relative z-10 max-w-3xl mx-auto pt-24 pb-10 flex flex-col items-center">
+          <span className="inline-block mt-6 bg-white/85 backdrop-blur-xs text-[#3E2723] text-[11px] uppercase tracking-[0.25em] font-medium px-4 py-1.5 rounded-full">
             Piazza della Vittoria • Dal 1929
           </span>
 
           <h1
             style={{ textShadow: "0 2px 20px rgba(24, 15, 10, 0.55)" }}
-            className="font-serif font-semibold text-3xl sm:text-5xl md:text-6xl text-white leading-[1.12]"
+            className="mt-5 font-serif font-semibold text-3xl sm:text-5xl md:text-6xl text-white leading-[1.12]"
           >
             L&apos;arte della dolcezza a Cairo Montenotte
           </h1>
 
           <p
             style={{ textShadow: "0 1px 12px rgba(24, 15, 10, 0.6)" }}
-            className="text-base sm:text-lg text-white font-normal max-w-xl mx-auto leading-relaxed"
+            className="mt-5 mb-10 text-base sm:text-lg text-white font-normal max-w-xl mx-auto leading-relaxed"
           >
             Colazioni artigianali, granite siciliane, gelato mantecato fresco e
             aperitivi bistrot nel cuore della piazza.
           </p>
 
-          <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full">
             <Link
               href="/shop"
-              className="w-full sm:w-auto bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 rounded-full transition-all shadow-md"
+              className="w-[295px] sm:w-auto bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] text-xs uppercase tracking-[0.2em] font-medium px-5 sm:px-8 py-4 rounded-full transition-all shadow-md text-center"
             >
               Ordina Online
             </Link>
             <Link
               href="/prenota"
-              className="w-full sm:w-auto bg-white/95 hover:bg-white text-stone-800 text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 rounded-full transition-all shadow-md"
+              className="w-[295px] sm:w-auto bg-white/95 hover:bg-white text-stone-800 text-xs uppercase tracking-[0.2em] font-medium px-5 sm:px-8 py-4 rounded-full transition-all shadow-md text-center"
             >
               Prenota Tavolo o Torta
             </Link>
@@ -59,7 +59,7 @@ export default function HomePage() {
       </section>
 
       {/* SEZIONE UNICA: STORIA + SPECIALITÀ */}
-      <section className="bg-[#faf7ed] py-20 px-4 sm:px-6">
+      <section className="bg-[#faf7ed] pt-8 pb-20 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto space-y-20">
           {/* Blocco 1: Storia */}
           <div className="max-w-3xl mx-auto text-center flex flex-col items-center">
