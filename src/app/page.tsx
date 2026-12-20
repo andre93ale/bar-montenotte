@@ -120,16 +120,28 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* FASCIA PRENOTAZIONE CON SFUMATURA ROSA -> CREMA -> GRIGIO PIETRA */}
-      <section className="bg-gradient-to-r from-pink-50 via-[#faf7ed] to-[#9F9A8F]/15 py-16 px-4 sm:px-6 border-t border-pink-100/70">
-        <div className="max-w-2xl mx-auto flex flex-col items-center text-center">
+      {/* FASCIA PRENOTAZIONE CON DISSOLVENZA MORBIDA VERSO #faf7ed */}
+      <section className="relative py-20 px-4 sm:px-6 overflow-hidden">
+        {/* Livello sfumato orizzontale con dissolvenza superiore verso #faf7ed */}
+        <div
+          aria-hidden="true"
+          style={{
+            WebkitMaskImage:
+              "linear-gradient(to bottom, transparent 0%, black 35%, black 100%)",
+            maskImage:
+              "linear-gradient(to bottom, transparent 0%, black 35%, black 100%)",
+          }}
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-pink-50 via-[#faf7ed] to-[#9F9A8F]/15"
+        />
+
+        <div className="relative z-10 max-w-2xl mx-auto flex flex-col items-center text-center">
           <Image
             src="/images/coffe_shop.svg"
             alt=""
-            width={48}
-            height={48}
+            width={56}
+            height={56}
             aria-hidden="true"
-            className="w-12 h-12 object-contain opacity-85 mb-3"
+            className="w-14 h-14 object-contain opacity-85 mb-3"
           />
           <span className="text-[11px] uppercase tracking-[0.25em] text-[#5D4037] font-medium mb-2">
             In Piazza della Vittoria
