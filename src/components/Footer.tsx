@@ -4,10 +4,10 @@ import { DATI_BAR } from "@/data/montenotte";
 export default function Footer() {
   return (
     <footer className="bg-[#F4F3F6] border-t border-stone-200/80 text-stone-700 mt-20">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-14 grid grid-cols-1 md:grid-cols-3 gap-10 text-sm">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-14 grid grid-cols-1 md:grid-cols-3 gap-10 text-sm text-center">
         <div className="space-y-3">
           <p className="font-serif font-bold text-2xl text-[#3E2723]">
-            Montenotte — Dal 1929
+            Bar Montenotte — Dal 1929
           </p>
           <p className="text-sm leading-relaxed text-stone-700">
             Nel cuore di Piazza della Vittoria a Cairo Montenotte: colazioni
