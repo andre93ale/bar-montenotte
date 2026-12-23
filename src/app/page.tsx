@@ -61,7 +61,7 @@ export default function HomePage() {
       </section>
 
       {/* SEZIONE UNICA: STORIA + SPECIALITÀ */}
-      <section className="bg-[#faf7ed] pt-8 pb-20 px-4 sm:px-6">
+      <section className="bg-[#faf7ed] pt-8 pb-15 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto space-y-20">
           {/* Blocco 1: Storia */}
           <div className="max-w-3xl mx-auto text-center flex flex-col items-center">
@@ -123,7 +123,7 @@ export default function HomePage() {
       </section>
 
       {/* FASCIA PRENOTAZIONE CON DISSOLVENZA MORBIDA VERSO #faf7ed */}
-      <section className="relative py-20 px-4 sm:px-6 overflow-hidden">
+      <section className="relative py-15 px-4 sm:px-6 overflow-hidden">
         {/* Livello sfumato orizzontale con dissolvenza superiore verso #faf7ed */}
         <div
           aria-hidden="true"
