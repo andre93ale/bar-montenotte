@@ -9,5 +9,5 @@ html,
 body {
   background-color: #faf7ed;
   color: #334155;
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
 }

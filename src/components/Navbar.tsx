@@ -27,6 +27,7 @@ export default function Navbar() {
   const isTransparent = isHome && !scrolled && !mobileOpen;
 
   useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     const onScroll = () => {
       const y = window.scrollY || document.documentElement.scrollTop || 0;
       setScrolled(y > 20);
