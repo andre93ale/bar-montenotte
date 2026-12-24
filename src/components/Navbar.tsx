@@ -73,14 +73,14 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-xs uppercase tracking-[0.2em] transition-colors pb-1 ${
+                  className={`text-sm uppercase tracking-[0.14em] transition-colors pb-1 ${
                     isTransparent
                       ? attivo
-                        ? "text-white font-medium border-b border-white drop-shadow-xs"
-                        : "text-white/95 hover:text-white drop-shadow-xs"
+                        ? "text-white font-semibold border-b-2 border-white drop-shadow-sm"
+                        : "text-white font-medium hover:text-white/85 drop-shadow-sm"
                       : attivo
-                        ? "text-[#3E2723] font-medium border-b border-[#5D4037]"
-                        : "text-stone-600 hover:text-[#3E2723]"
+                        ? "text-[#3E2723] font-semibold border-b-2 border-[#3E2723]"
+                        : "text-[#5D4037] font-medium hover:text-[#3E2723]"
                   }`}
                 >
                   {link.label}
@@ -117,14 +117,14 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-xs uppercase tracking-[0.2em] transition-colors pb-1 ${
+                  className={`text-sm uppercase tracking-[0.14em] transition-colors pb-1 ${
                     isTransparent
                       ? attivo
-                        ? "text-white font-medium border-b border-white drop-shadow-xs"
-                        : "text-white/95 hover:text-white drop-shadow-xs"
+                        ? "text-white font-semibold border-b-2 border-white drop-shadow-sm"
+                        : "text-white font-medium hover:text-white/85 drop-shadow-sm"
                       : attivo
-                        ? "text-[#3E2723] font-medium border-b border-[#5D4037]"
-                        : "text-stone-600 hover:text-[#3E2723]"
+                        ? "text-[#3E2723] font-semibold border-b-2 border-[#3E2723]"
+                        : "text-[#5D4037] font-medium hover:text-[#3E2723]"
                   }`}
                 >
                   {link.label}
@@ -135,7 +135,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setCarrelloAperto(true)}
-              className={`inline-flex items-center gap-2 text-xs font-medium px-4 py-2 rounded-full transition-all cursor-pointer ${
+              className={`inline-flex items-center gap-2 text-sm font-semibold px-4 py-2 rounded-full transition-all cursor-pointer ${
                 isTransparent
                   ? "bg-[#faf7ed] hover:bg-white text-[#3E2723] shadow-md"
                   : "bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed]"
@@ -143,10 +143,10 @@ export default function Navbar() {
             >
               <span>Ordine</span>
               <span
-                className={`px-2 py-0.5 rounded-full text-[11px] ${
+                className={`px-2 py-0.5 rounded-full text-xs ${
                   isTransparent
-                    ? "bg-[#3E2723]/10 text-[#3E2723]"
-                    : "bg-white/15 text-white"
+                    ? "bg-[#3E2723]/15 text-[#3E2723]"
+                    : "bg-white/20 text-white"
                 }`}
               >
                 {totalePezzi}
