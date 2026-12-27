@@ -10,7 +10,7 @@ export const metadata = {
 
 export default function ChiSiamoPage() {
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-14 space-y-14">
+    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 space-y-14">
       <div className="max-w-2xl mx-auto flex flex-col items-center space-y-2.5 text-center">
         <Image
           src="/images/list.svg"
