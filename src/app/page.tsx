@@ -21,7 +21,7 @@ export default function HomePage() {
           className="object-cover object-center"
         />
         {/* Velo caldo luminoso che sfuma verso #faf7ed */}
-        <div className="absolute inset-0 bg-gradient-to-b from-stone-950/45 via-stone-950/25 to-[#faf7ed]" />
+        <div className="absolute inset-0 bg-linear-to-b from-stone-950/45 via-stone-950/25 to-[#faf7ed]" />
 
         <div className="relative z-10 max-w-3xl mx-auto pt-24 pb-10 flex flex-col items-center">
           <span className="inline-block mt-6 bg-white/85 backdrop-blur-xs text-[#3E2723] text-[11px] uppercase tracking-[0.25em] font-medium px-4 py-1.5 rounded-full">
@@ -46,13 +46,13 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full">
             <Link
               href="/shop"
-              className="w-[295px] sm:w-auto bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] text-xs uppercase tracking-[0.2em] font-medium px-5 sm:px-8 py-4 rounded-full transition-all shadow-md text-center"
+              className="w-73.75 sm:w-auto bg-[#3E2723] hover:bg-[#5D4037] text-[#faf7ed] text-xs uppercase tracking-[0.2em] font-medium px-5 sm:px-8 py-4 rounded-full transition-all shadow-md text-center"
             >
               Ordina Online
             </Link>
             <Link
               href="/prenota"
-              className="w-[295px] sm:w-auto bg-white/95 hover:bg-white text-stone-800 text-xs uppercase tracking-[0.2em] font-medium px-5 sm:px-8 py-4 rounded-full transition-all shadow-md text-center"
+              className="w-73.75 sm:w-auto bg-white/95 hover:bg-white text-stone-800 text-xs uppercase tracking-[0.2em] font-medium px-5 sm:px-8 py-4 rounded-full transition-all shadow-md text-center"
             >
               Prenota Tavolo o Torta
             </Link>
@@ -133,7 +133,7 @@ export default function HomePage() {
             maskImage:
               "linear-gradient(to bottom, transparent 0%, black 35%, black 100%)",
           }}
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-pink-50 via-[#faf7ed] to-[#9F9A8F]/15"
+          className="pointer-events-none absolute inset-0 bg-linear-to-r from-pink-50 via-[#faf7ed] to-[#9F9A8F]/15"
         />
 
         <div className="relative z-10 max-w-2xl mx-auto flex flex-col items-center text-center">
