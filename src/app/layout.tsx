@@ -28,6 +28,10 @@ export const metadata: Metadata = {
   },
   description:
     "In Piazza della Vittoria a Cairo Montenotte dal 1929: colazioni artigianali, gelato, granite siciliane, torte su ordinazione e aperitivi bistrot.",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default function RootLayout({
